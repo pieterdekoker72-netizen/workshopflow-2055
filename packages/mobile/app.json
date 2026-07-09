@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.workshopflow_x7k2.runable",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#14161A"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "extra": {
+      "apiUrl": "https://worksho-0vgnynv-preview-4200.runable.site/",
+      "applicationId": "worksho-0vgnynv",
+      "runableAuthIssuer": "https://api.runable.com/api/auth"
+    },
+    "ios": {
+      "bundleIdentifier": "com.workshopflow_x7k2.runable",
+      "supportsTablet": true
+    },
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#14161A"
+    },
+    "name": "Workshop Flow",
+    "slug": "workshop-flow",
+    "version": "1.0.0",
+    "scheme": "runable-worksho-0vgnynv",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Workshop Flow to access your photos to attach job progress images.",
+          "cameraPermission": "Allow Workshop Flow to use the camera to capture job progress photos."
+        }
+      ]
+    ]
+  }
+}
